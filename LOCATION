@@ -1,1 +1,8 @@
-[]
+[
+  "https://cdn.cvattv.com.ar/live/c7eds/Fox_Sports_Premiun_HD/SA_Live_dash_cenc/Fox_Sports_Premiun_HD.mpd",
+  "https://cdn.cvattv.com.ar/live/c3eds/AmericaTV/SA_Live_dash_cenc/AmericaTV.mpd",
+  "https://chromecast.cvattv.com.ar/live/c3eds/Canal9/SA_Live_dash_cenc/Canal9.mpd",
+  "https://lb-02-slo.cvattv.com.ar/live/c6eds/EWTN/SA_Live_dash_cenc/EWTN.mpd",
+  "https://cdn.cvattv.com.ar/live/c6eds/Artear_Internacional/SA_Live_dash_cenc/Artear_Internacional.mpd",
+  "https://cdn.cvattv.com.ar/live/c7eds/A3_Series/SA_Live_dash_cenc/A3_Series.mpd"
+]
