@@ -1,7 +1,8 @@
 [
-  "https://flow-live-t.dlt.qwilted-cds.cqloud.com/live/c7eds/Fox_Sports_Premiun_HD/SA_Live_hls_fairplay/Fox_Sports_Premiun_HD.m3u8",
+"https://cdn.cvattv.com.ar/live/c3eds/AmericaTV/SA_Live_hls_fairplay/AmericaTV.m3u8",  
+"https://cdn-py.cvattv.com.ar/live/c6eds/EWTN/SA_Live_dash_enc/EWTN.mpd",
   "https://chromecast.cvattv.com.ar/live/c7eds/Fox_Sports_Premiun_HD/SA_Live_dash_cenc_C/Fox_Sports_Premiun_HD.mpd",
-  "https://chromecast.cvattv.com.ar/live/c7eds/Fox_Sports_Premiun_HD/SA_Live_hls_fairplay/Fox_Sports_Premiun_HD.m3u8",
+  "https://cdn-py.cvattv.com.ar/live/c4eds/UNICANAL_C4/SA_Live_dash_enc/UNICANAL_C4.mpd,",
   "https://lb-02-slo.cvattv.com.ar/live/c7eds/Fox_Sports_Premiun_HD/SA_Live_hls_fairplay/Fox_Sports_Premiun_HD.m3u8",
   "http://cdn.app.flow.com.ar/live/c7eds/Fox_Sports_Premiun_HD/SA_Live_hls_fairplay/Fox_Sports_Premiun_HD.m3u8",
   "http://lb-02-slo.cvattv.com.ar/live/c7eds/Fox_Sports_Premiun_HD/SA_Live_hls_fairplay/Fox_Sports_Premiun_HD.m3u8"
